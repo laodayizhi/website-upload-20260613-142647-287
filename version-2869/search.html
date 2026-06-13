@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>站内搜索 - 高清视频网</title>
+  <meta name="description" content="搜索高清视频网全部影片，手机高清视频在线看-免费提供最新电影、电视剧、动漫、综艺的高清正版视频平台">
+  <meta name="keywords" content="搜索,影视搜索,手机高清视频,在线看,免费电影,电视剧,动漫,综艺,高清正版视频平台,视频网站,在线播放">
+  <meta name="renderer" content="webkit">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/app.js"></script>
+  <script defer src="assets/site-data.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="高清视频网首页">
+        <span class="brand-icon">▶</span>
+        <span class="brand-text">高清视频网</span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <div class="nav-dropdown">
+          <a href="categories.html">分类</a>
+          <div class="dropdown-panel">
+              <a href="category/featured.html">精选推荐</a>
+              <a href="category/movie.html">电影大片</a>
+              <a href="category/series.html">剧集热播</a>
+              <a href="category/animation.html">动漫动画</a>
+              <a href="category/variety.html">综艺纪录</a>
+              <a href="category/suspense.html">悬疑惊悚</a>
+              <a href="category/sci-fi.html">科幻奇幻</a>
+              <a href="category/action.html">动作冒险</a>
+              <a href="category/comedy.html">喜剧爱情</a>
+              <a href="category/family.html">家庭剧情</a>
+              <a href="category/china.html">华语热播</a>
+              <a href="category/global.html">环球影库</a>
+          </div>
+        </div>
+        <a href="ranking.html">排行榜</a>
+        <a href="search.html">搜索</a>
+      </nav>
+      <form class="nav-search" action="search.html" method="get" role="search">
+        <input type="search" name="q" aria-label="搜索影视作品" placeholder="搜索影视作品...">
+        <button type="submit" aria-label="提交搜索">⌕</button>
+      </form>
+      <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-panel" data-mobile-panel>
+      <form action="search.html" method="get" role="search">
+        <input type="search" name="q" aria-label="搜索影视作品" placeholder="搜索影视作品...">
+        <button type="submit">搜索</button>
+      </form>
+      <nav aria-label="移动端导航">
+        <a href="index.html">首页</a>
+        <a href="categories.html">分类总览</a>
+        <a href="ranking.html">排行榜</a>
+        <a href="category/featured.html">精选推荐</a>
+        <a href="category/movie.html">电影大片</a>
+        <a href="category/series.html">剧集热播</a>
+        <a href="category/animation.html">动漫动画</a>
+        <a href="category/variety.html">综艺纪录</a>
+        <a href="category/suspense.html">悬疑惊悚</a>
+        <a href="category/sci-fi.html">科幻奇幻</a>
+        <a href="category/action.html">动作冒险</a>
+        <a href="category/comedy.html">喜剧爱情</a>
+        <a href="category/family.html">家庭剧情</a>
+        <a href="category/china.html">华语热播</a>
+        <a href="category/global.html">环球影库</a>
+      </nav>
+    </div>
+  </header>
+  <main data-search-page>
+    <section class="page-hero page-hero--blue">
+      <div class="container">
+        <span class="eyebrow">Search</span>
+        <h1>站内搜索</h1>
+        <p>输入片名、类型、地区、年份、标签，即可查找全站影片页面。</p>
+        <form class="search-hero-form" action="search.html" method="get">
+          <input type="search" name="q" data-search-input aria-label="搜索关键词" placeholder="搜索电影、电视剧、动漫、综艺">
+          <button class="btn btn-primary" type="submit">搜索</button>
+        </form>
+      </div>
+    </section>
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Results</span>
+            <h2 data-search-title>搜索结果</h2>
+          </div>
+          <a class="view-more" href="categories.html">浏览分类</a>
+        </div>
+        <div class="movie-grid movie-grid--four" data-search-results></div>
+        <p class="empty-state" hidden data-search-empty>没有找到匹配的影片，请尝试其他关键词。</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="footer-logo" href="index.html">高清视频网</a>
+        <p>手机高清视频在线看-免费提供最新电影、电视剧、动漫、综艺的高清正版视频平台</p>
+      </div>
+      <div>
+        <h2>频道导航</h2>
+        <div class="footer-links">
+          <a href="category/featured.html">精选推荐</a><a href="category/movie.html">电影大片</a><a href="category/series.html">剧集热播</a><a href="category/animation.html">动漫动画</a><a href="category/variety.html">综艺纪录</a><a href="category/suspense.html">悬疑惊悚</a><a href="category/sci-fi.html">科幻奇幻</a><a href="category/action.html">动作冒险</a>
+        </div>
+      </div>
+      <div>
+        <h2>快捷入口</h2>
+        <div class="footer-links">
+          <a href="categories.html">分类总览</a>
+          <a href="ranking.html">排行榜</a>
+          <a href="search.html">站内搜索</a>
+          <a href="sitemap.xml">站点地图</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
